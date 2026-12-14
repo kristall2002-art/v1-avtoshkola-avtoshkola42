@@ -1,4 +1,4 @@
-/* Автошкола «42»: фирменные цвета цвет старого сайта #1f6fd1 (xn--42-6kcaj2chwb1b5d.xn--p1acf), яркая версия по образцу «Волны» и «Авто Клуба» */
+/* Автошкола42: фирменные цвета цвет старого сайта #1f6fd1 (xn--42-6kcaj2chwb1b5d.xn--p1acf), яркая версия по образцу «Волны» и «Авто Клуба» */
 :root{--spot:24,85,160}
 html[data-theme="light"]{--accent:#124078;--accent-d:#124078;--accent-l:#1855a0;--accent-soft:rgba(18,64,120,.12);--on-accent:#fff}
 .btn-glass.btn-book,.btn-glass.btn-book:hover,.hdr .btn-primary,.mmenu .btn-primary,.sec:not(.sec-hero) .btn-primary,.btn-primary,
